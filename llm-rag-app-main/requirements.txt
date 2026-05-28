@@ -1,0 +1,7 @@
+streamlit
+langchain[embeddings]
+transformers
+faiss-cpu
+python-dotenv
+PyPDF2
+sentence-transformers
